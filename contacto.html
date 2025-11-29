@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sound Bart Studio - Contacto</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Sound Bart Studio</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="nosotros.html">Sobre Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="content">
+      <h1>Contacto</h1>
+      <p>Puedes escribirnos a: soundbartstudio@gmail.com o visitar nuestro estudio en Las Tunas, Cuba.</p>
+<section class="hero">
+  <h1>Contáctanos</h1>
+  <p>¿Estás listo para grabar tu música o quieres saber más? ¡Estamos aquí para escucharte!</p>
+</section>
+
+<section>
+  <h2>✍️ Escríbenos</h2>
+  <form id="contactForm">
+    <label for="nombre">Nombre completo:</label>
+    <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre...">
+
+    <label for="email">Correo electrónico:</label>
+    <input type="email" id="email" name="email" required placeholder="correo@ejemplo.com">
+
+    <label for="mensaje">Mensaje:</label>
+    <textarea id="mensaje" name="mensaje" rows="6" required placeholder="Cuéntanos tu proyecto..."></textarea>
+
+    <button type="submit">Enviar</button>
+  </form>
+  <p id="formResponse" style="margin-top: 1em;"></p>
+</section>
+
+<section>
+  <h2>📍 ¿Dónde estamos?</h2>
+  <p>Ubicados en el Centro Mixto Simón Bolívar, Las Tunas, Cuba.</p>
+  <p><strong>Email:</strong> soundbartstudio@gmail.com</p>
+  <p><strong>WhatsApp:</strong> +53 5 555 5555</p>
+</section>
+
+<script>
+  const form = document.getElementById('contactForm');
+  const response = document.getElementById('formResponse');
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    response.textContent = '✅ ¡Gracias por tu mensaje! Nos pondremos en contacto contigo pronto.';
+    form.reset();
+  });
+</script>
+
+    </section>
+  </main>
+</body>
+</html>
